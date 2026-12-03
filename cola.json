@@ -219,23 +219,6 @@
   },
   {
    "tipo": "historia",
-   "fecha": "2026-12-02",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "17913760968521744",
-   "nota": "Formación médica: conocimiento"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-03",
-   "hora": "09",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-12-02",
-   "reel_hora": "19",
-   "nota": "Compartir reel publicado: error_30"
-  },
-  {
-   "tipo": "historia",
    "fecha": "2026-12-03",
    "hora": "13",
    "fuente": "instagram",
@@ -363,6 +346,22 @@
    "fuente": "instagram",
    "ig_media_id": "18172138009479193",
    "nota": "Párpados CO2 + HIFU"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2026-12-08",
+   "hora": "20",
+   "fuente": "instagram",
+   "ig_media_id": "17913760968521744",
+   "nota": "Formación médica: conocimiento (reprogramada: no salió el 2 dic 8 pm)"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2026-12-09",
+   "hora": "09",
+   "fuente": "instagram",
+   "ig_media_id": "18582462655078636",
+   "nota": "Compartir reel publicado: error_30 (reprogramada: no salió el 3 dic 9 am)"
   }
  ]
 }
