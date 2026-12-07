@@ -439,9 +439,15 @@
    "tipo": "historia",
    "fecha": "2026-12-12",
    "hora": "13",
-   "fuente": "repo",
-   "archivo": "historias/s01.mp4",
-   "nota": "s01 · Sueroterapia biológica"
+   "fuente": "repo_secuencia",
+   "archivos": [
+    "historias/sec_sueroterapia/01.mp4",
+    "historias/sec_sueroterapia/02.mp4",
+    "historias/sec_sueroterapia/03.mp4",
+    "historias/sec_sueroterapia/04.mp4",
+    "historias/sec_sueroterapia/05.mp4"
+   ],
+   "nota": "Secuencia Sueroterapia (Pausa, Primero, Calma, Para ti, Agenda)"
   },
   {
    "tipo": "historia",
@@ -535,9 +541,14 @@
    "tipo": "historia",
    "fecha": "2026-12-16",
    "hora": "13",
-   "fuente": "repo",
-   "archivo": "historias/d03.mp4",
-   "nota": "d03 · ¿La depilación láser es también para hombres?"
+   "fuente": "repo_secuencia",
+   "archivos": [
+    "historias/sec_depilacion/01.mp4",
+    "historias/sec_depilacion/02.mp4",
+    "historias/sec_depilacion/03.mp4",
+    "historias/sec_depilacion/04.mp4"
+   ],
+   "nota": "Secuencia Depilación láser (Láser, Axilas, Él, Agenda)"
   },
   {
    "tipo": "historia",
@@ -631,9 +642,15 @@
    "tipo": "historia",
    "fecha": "2026-12-20",
    "hora": "13",
-   "fuente": "repo",
-   "archivo": "historias/l03.mp4",
-   "nota": "l03 · ¿Tu piel la necesita?"
+   "fuente": "repo_secuencia",
+   "archivos": [
+    "historias/sec_limpieza/01.mp4",
+    "historias/sec_limpieza/02.mp4",
+    "historias/sec_limpieza/03.mp4",
+    "historias/sec_limpieza/04.mp4",
+    "historias/sec_limpieza/05.mp4"
+   ],
+   "nota": "Secuencia Limpieza facial (Piel, Limpia, Fresca, Luz, Agenda)"
   },
   {
    "tipo": "historia",
@@ -978,6 +995,38 @@
    "fuente": "repo",
    "archivo": "historias/l09.mp4",
    "nota": "l09 · Tu piel también merece un respiro"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-04",
+   "hora": "09",
+   "fuente": "repo",
+   "archivo": "historias/s01.mp4",
+   "nota": "s01 · Sueroterapia biológica"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-04",
+   "hora": "13",
+   "fuente": "repo",
+   "archivo": "historias/d03.mp4",
+   "nota": "d03 · ¿La depilación láser es también para hombres?"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-04",
+   "hora": "20",
+   "fuente": "repo",
+   "archivo": "historias/l03.mp4",
+   "nota": "l03 · ¿Tu piel la necesita?"
+  },
+  {
+   "tipo": "reel",
+   "fecha": "2026-12-08",
+   "hora": "19",
+   "archivo": "reels/sueroterapia_pro.mp4",
+   "nota": "sueroterapia_pro",
+   "caption": "Sueroterapia biológica: medicina con criterio, no una moda 💧 Antes de cualquier suero hay una valoración médica: el médico revisa tu historia y decide si es para ti. Se aplica en la clínica, en sillón reclinable, con el equipo del Dr. Diego Serna.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#sueroterapia #bienestar #medicinaestetica #valoracionmedica #cucuta #wiwamedicalcenter"
   }
  ]
 }
