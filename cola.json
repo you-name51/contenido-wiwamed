@@ -1,1526 +1,1543 @@
 {
- "cuenta": "wiwamed.co",
- "cola": [
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-26",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "18063009698654429",
-   "nota": "Mitos y verdades de la toxina"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-27",
-   "hora": "09",
-   "fuente": "instagram",
-   "ig_media_id": "18111114779617118",
-   "nota": "Depilación láser: no en cualquier manos"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-27",
-   "hora": "13",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-11-26",
-   "reel_hora": "13",
-   "nota": "Compartir reel publicado: Flacidez infrarrojo (Business Suite)"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-11-27",
-   "hora": "19",
-   "archivo": "reels/labios_frente.mp4",
-   "caption": "2 en 1 ✨ Labios + frente en un solo protocolo: ácido hialurónico para darle volumen y proyección a tus labios y toxina botulínica para suavizar las líneas de expresión de la frente. Beneficio de temporada, solo por pocos días.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#labios #toxinabotulinica #acidohialuronico #armonizacionfacial #medicinaestetica #cucuta #wiwamedicalcenter",
-   "nota": "labios_frente"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-27",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "17869770447659672",
-   "nota": "Hábitos que envejecen la piel"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-28",
-   "hora": "09",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-11-27",
-   "reel_hora": "19",
-   "nota": "Compartir reel publicado: labios_frente"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-28",
-   "hora": "13",
-   "fuente": "instagram",
-   "ig_media_id": "18204789604343210",
-   "nota": "Corporal: el inicio del cambio"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-11-28",
-   "hora": "19",
-   "archivo": "reels/seis_sesiones.mp4",
-   "caption": "Frena aquí si quieres rejuvenecer tu rostro antes de que termine el año ✋ 6 sesiones para tensar, tonificar y mejorar la calidad de tu piel + 1 sesión completa de toxina botulínica para las líneas de expresión. Beneficio exclusivo de temporada, con respaldo médico.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#rejuvenecimientofacial #toxinabotulinica #flacidez #medicinaestetica #cucuta #wiwamedicalcenter",
-   "nota": "seis_sesiones"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-28",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "18023976512869654",
-   "nota": "Perfila tu nariz sin cirugía"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-29",
-   "hora": "09",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-11-28",
-   "reel_hora": "19",
-   "nota": "Compartir reel publicado: seis_sesiones"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-29",
-   "hora": "13",
-   "fuente": "instagram",
-   "ig_media_id": "17891374818435993",
-   "nota": "Fatiga: sueroterapia"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-11-29",
-   "hora": "19",
-   "archivo": "reels/regalate.mp4",
-   "caption": "Antes de que se termine el año, regálate ese cambio que llevas postergando 🎁 Protocolos de fin de año que combinan ácido hialurónico para voluminizar y perfilar tus labios y toxina botulínica para las líneas de expresión: armonía para tu rostro.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#regalate #labios #toxinabotulinica #armonizacionfacial #medicinaestetica #cucuta #wiwamedicalcenter",
-   "nota": "regalate"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-29",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "18444456745182513",
-   "nota": "Hilos PDO / colágeno"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-30",
-   "hora": "09",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-11-29",
-   "reel_hora": "19",
-   "nota": "Compartir reel publicado: regalate"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-30",
-   "hora": "13",
-   "fuente": "instagram",
-   "ig_media_id": "18418526791148424",
-   "nota": "Cicatrices de acné"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-11-30",
-   "hora": "19",
-   "archivo": "reels/tres_mentiras.mp4",
-   "caption": "3 mentiras que te dijeron sobre la toxina botulínica ❌ Que deja la cara paralizada, que si la dejas te arrugas más y que es solo para personas mayores. El Dr. Diego Serna te lo explica con criterio médico.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#toxinabotulinica #mitosyverdades #prevencion #medicinaestetica #cucuta #wiwamedicalcenter",
-   "nota": "tres_mentiras"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-11-30",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "18146947750484942",
-   "nota": "Depilación láser masculina"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-01",
-   "hora": "09",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-11-30",
-   "reel_hora": "19",
-   "nota": "Compartir reel publicado: tres_mentiras"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-01",
-   "hora": "13",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-11-30",
-   "reel_hora": "13",
-   "nota": "Compartir reel publicado: Labios y contorno (Business Suite)"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-01",
-   "hora": "19",
-   "archivo": "reels/gluteos.mp4",
-   "caption": "¿Glúteos con más forma, proyección y firmeza sin prótesis y sin incapacidad? 🍑 Bioestimuladores de colágeno para la calidad de la piel y la celulitis + electroestimulación para la tonicidad muscular. Colágeno + músculo = firmeza.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#gluteos #bioestimuladores #colageno #celulitis #medicinaestetica #cucuta #wiwamedicalcenter",
-   "nota": "gluteos"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-01",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "18095670514923247",
-   "nota": "Labios: rejuvenecer"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-02",
-   "hora": "09",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-12-01",
-   "reel_hora": "19",
-   "nota": "Compartir reel publicado: gluteos"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-02",
-   "hora": "13",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-12-01",
-   "reel_hora": "13",
-   "nota": "Compartir reel publicado: Cicatriz láser CO2 (Business Suite)"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-02",
-   "hora": "19",
-   "archivo": "reels/error_30.mp4",
-   "caption": "El error más común después de los 30: esperar a que se marque la arruga para empezar a cuidarte ⏳ La medicina estética moderna es para prevenir y mantener el colágeno activo de tu piel. Envejece sin que nadie note qué te haces y sin cirugía.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#prevencion #colageno #antienvejecimiento #medicinaestetica #cucuta #wiwamedicalcenter",
-   "nota": "error_30"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-03",
-   "hora": "13",
-   "fuente": "instagram",
-   "ig_media_id": "18069287579264944",
-   "nota": "Postoperatorio seguro"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-03",
-   "hora": "19",
-   "archivo": "reels/nueva_era.mp4",
-   "caption": "La nueva era de los inyectables 💉✨ Resultados naturales e imperceptibles: preventivo, personalizado y planificado. Mejorar volúmenes, soporte y calidad de piel respetando tu anatomía, nunca distorsionar tu rostro.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#inyectables #resultadosnaturales #armonizacionfacial #medicinaestetica #cucuta #wiwamedicalcenter",
-   "nota": "nueva_era"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-03",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "17975293697898305",
-   "nota": "Conoce al Dr. Diego Serna"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-04",
-   "hora": "09",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-12-03",
-   "reel_hora": "19",
-   "nota": "Compartir reel publicado: nueva_era"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-04",
-   "hora": "13",
-   "fuente": "instagram",
-   "ig_media_id": "18053064353107215",
-   "nota": "Protector solar todos los días"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-04",
-   "hora": "19",
-   "archivo": "reels/abdomen.mp4",
-   "caption": "No llegues a las fiestas de fin de año ocultando tu abdomen con fajas o ropa holgada 🎄 Todavía estás a tiempo de trabajar esa grasa localizada sin quirófano ni incapacidad, con tecnologías médicas y criolipólisis, para recuperar tu cintura.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#abdomen #grasalocalizada #criolipolisis #sinquirofano #medicinaestetica #cucuta #wiwamedicalcenter",
-   "nota": "abdomen"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-04",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "18141381706515050",
-   "nota": "Rinomodelación"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-05",
-   "hora": "09",
-   "fuente": "reel_de",
-   "reel_fecha": "2026-12-04",
-   "reel_hora": "19",
-   "nota": "Compartir reel publicado: abdomen"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-05",
-   "hora": "13",
-   "fuente": "instagram",
-   "ig_media_id": "17948408700256116",
-   "nota": "Adiós a la cuchilla"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-05",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "18133117540823383",
-   "nota": "Esto hacemos en WIWA"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-06",
-   "hora": "09",
-   "fuente": "instagram",
-   "ig_media_id": "17873108583645784",
-   "nota": "Una nueva era de bienestar (web)"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-06",
-   "hora": "13",
-   "fuente": "instagram",
-   "ig_media_id": "17883343650547051",
-   "nota": "Pacientes reales"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-06",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "18073766732606524",
-   "nota": "Criolipólisis resultado real"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-07",
-   "hora": "09",
-   "fuente": "instagram",
-   "ig_media_id": "17946850593365221",
-   "nota": "No es magia"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-07",
-   "hora": "13",
-   "fuente": "instagram",
-   "ig_media_id": "18511856077103600",
-   "nota": "Dos jeringas de ácido hialurónico"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-07",
-   "hora": "20",
-   "fuente": "instagram",
-   "ig_media_id": "18113768600612548",
-   "nota": "Rostro y cuello"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-08",
-   "hora": "09",
-   "fuente": "instagram",
-   "ig_media_id": "18028345436869779",
-   "nota": "Axilas Q-Switch + IPL"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-08",
-   "hora": "13",
-   "fuente": "instagram",
-   "ig_media_id": "18172138009479193",
-   "nota": "Párpados CO2 + HIFU"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-08",
-   "hora": "19",
-   "archivo": "reels/sueroterapia_pro.mp4",
-   "nota": "sueroterapia_pro",
-   "caption": "Sueroterapia biológica: medicina con criterio, no una moda 💧 Antes de cualquier suero hay una valoración médica: el médico revisa tu historia y decide si es para ti. Se aplica en la clínica, en sillón reclinable, con el equipo del Dr. Diego Serna.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#sueroterapia #bienestar #medicinaestetica #valoracionmedica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-08",
-   "hora": "20",
-   "fuente": "repo",
-   "archivo": "historias/o29.mp4",
-   "nota": "Día láser · o29 ¿Qué es el láser CO2?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-09",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s01.mp4",
-   "nota": "s01 · Sueroterapia biológica"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-09",
-   "hora": "13",
-   "fuente": "repo_secuencia",
-   "tema": "Sueroterapia",
-   "archivos": [
-    "historias/sec_sueroterapia/01.mp4",
-    "historias/sec_sueroterapia/02.mp4",
-    "historias/sec_sueroterapia/03.mp4",
-    "historias/sec_sueroterapia/04.mp4",
-    "historias/sec_sueroterapia/05.mp4"
-   ],
-   "nota": "Secuencia Sueroterapia"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-09",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s03.mp4",
-   "nota": "s03 · ¿Qué pasa antes de una sueroterapia?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-10",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d01.mp4",
-   "nota": "d01 · Menos vello, con criterio médico"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-10",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d02.mp4",
-   "nota": "d02 · ¿Qué zonas puedes tratar?"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-10",
-   "hora": "19",
-   "archivo": "reels/hidratacion_facial.mp4",
-   "nota": "hidratacion_facial",
-   "caption": "Más que una limpieza: hidratación facial médica 💧 Tres pasos —limpiar, exfoliar e hidratar— en unos 30 minutos, explicados por el Dr. Diego Serna, médico especialista en medicina estética.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#hidratacionfacial #cuidadodelapiel #medicinaestetica #skincare #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-10",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d05.mp4",
-   "nota": "d05 · Empieza hoy tu depilación láser"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-11",
-   "hora": "07",
-   "archivo": "reels/cada_caso_su_plan.mp4",
-   "nota": "cada_caso_su_plan",
-   "caption": "¿Solo cirugía? No siempre ✨ Hoy empieza un caso de abdomen: estrías, flacidez y contorno, con un plan de tratamiento a largo plazo y tecnología médica de microagujas con radiofrecuencia. Cada caso tiene su propio plan. Acompáñanos.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#abdomen #estrias #flacidez #radiofrecuencia #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-11",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/l01.mp4",
-   "nota": "l01 · Limpia, extrae e hidrata en una sesión"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-11",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/l06.mp4",
-   "nota": "l06 · Tu piel, lista para diciembre"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-11",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/l03.mp4",
-   "nota": "l03 · ¿Tu piel la necesita?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-12",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina/01.mp4",
-   "nota": "Secuencia Toxina botulínica 1/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-12",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina/02.mp4",
-   "nota": "Secuencia Toxina botulínica 2/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-12",
-   "hora": "12",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina/03.mp4",
-   "nota": "Secuencia Toxina botulínica 3/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-12",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina/04.mp4",
-   "nota": "Secuencia Toxina botulínica 4/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-12",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina/05.mp4",
-   "nota": "Secuencia Toxina botulínica 5/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-12",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina/06.mp4",
-   "nota": "Secuencia Toxina botulínica 6/6"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-12",
-   "hora": "19",
-   "archivo": "reels/tip_del_dr_serna.mp4",
-   "nota": "tip_del_dr_serna",
-   "caption": "El tip del Dr. Serna 👨‍⚕️ Rejuvenecimiento facial en hombres: bioestimulador de colágeno para la firmeza y toxina botulínica para las líneas de expresión de la frente, el entrecejo y las patas de gallina. Todo empieza con una valoración médica especializada.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#rejuvenecimientofacial #toxinabotulinica #bioestimuladores #hombres #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-13",
-   "hora": "07",
-   "archivo": "reels/ellos_tambien.mp4",
-   "nota": "ellos_tambien",
-   "caption": "Ellos también se cuidan 💪 Volumen y firmeza en el rostro con ácido hialurónico y un bioestimulador de colágeno, aplicados por el Dr. Diego Serna. Cuidarse no tiene género.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#hombresquesecuidan #acidohialuronico #bioestimuladores #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-13",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s02.mp4",
-   "nota": "s02 · Así es tu sesión en WIWA"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-13",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s04.mp4",
-   "nota": "s04 · Paso a paso"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-13",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s07.mp4",
-   "nota": "s07 · Diciembre también es para cuidarte"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-14",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "HIFU",
-   "archivo": "historias/o07.mp4",
-   "nota": "o07 · Efecto tensor sin agujas"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-14",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "HIFU",
-   "archivo": "historias/o36.mp4",
-   "nota": "o36 · ¿Qué es el HIFU?"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-14",
-   "hora": "19",
-   "archivo": "reels/el_doctor_de_los_ninos.mp4",
-   "nota": "el_doctor_de_los_ninos",
-   "caption": "Él cuida a los niños de Cúcuta… y hoy vino a cuidarse él 🩺 Un pediatra de la ciudad confía su rejuvenecimiento de piel al Dr. Diego Serna. Porque cuidarse no tiene edad.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#rejuvenecimiento #cuidarsenotieneedad #hombresquesecuidan #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-14",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "HIFU",
-   "archivo": "historias/o08.mp4",
-   "nota": "o08 · ¿Se puede tratar la papada sin cirugía?"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-15",
-   "hora": "07",
-   "archivo": "reels/ojeras.mp4",
-   "nota": "ojeras",
-   "caption": "Mirada descansada 👁️ Tratamiento de ojeras punto a punto, con calma y con criterio médico. Primero se valora tu mirada; después se decide qué necesita.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#ojeras #miradadescansada #acidohialuronico #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-15",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/sec_depilacion/01.mp4",
-   "nota": "Secuencia Depilación láser 1/4"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-15",
-   "hora": "12",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/sec_depilacion/02.mp4",
-   "nota": "Secuencia Depilación láser 2/4"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-15",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/sec_depilacion/03.mp4",
-   "nota": "Secuencia Depilación láser 3/4"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-15",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/sec_depilacion/04.mp4",
-   "nota": "Secuencia Depilación láser 4/4"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-16",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/sec_limpieza/01.mp4",
-   "nota": "Secuencia Limpieza facial 1/5"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-16",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/sec_limpieza/02.mp4",
-   "nota": "Secuencia Limpieza facial 2/5"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-16",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/sec_limpieza/03.mp4",
-   "nota": "Secuencia Limpieza facial 3/5"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-16",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/sec_limpieza/04.mp4",
-   "nota": "Secuencia Limpieza facial 4/5"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-16",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/sec_limpieza/05.mp4",
-   "nota": "Secuencia Limpieza facial 5/5"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-16",
-   "hora": "19",
-   "archivo": "reels/un_respiro_para_tu_piel.mp4",
-   "nota": "un_respiro_para_tu_piel",
-   "caption": "Un respiro para tu piel 🌿 Limpiar, exfoliar, hidratar y luz: una pausa en cabina para que tu piel —y tú— respiren.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#limpiezafacial #cuidadodelapiel #skincare #bienestar #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-17",
-   "hora": "07",
-   "archivo": "reels/microagujas.mp4",
-   "nota": "microagujas",
-   "caption": "Tu piel, punto a punto ✨ Microagujas médicas para trabajar la textura, los poros y las marcas del acné, con valoración previa. Tecnología de última generación en manos médicas.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#microagujas #cicatricesdeacne #poros #texturadelapiel #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-17",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Cicatrices de acné",
-   "archivo": "historias/sec_acne/01.mp4",
-   "nota": "Secuencia Cicatrices de acné 1/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-17",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Cicatrices de acné",
-   "archivo": "historias/sec_acne/02.mp4",
-   "nota": "Secuencia Cicatrices de acné 2/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-17",
-   "hora": "12",
-   "fuente": "repo",
-   "tema": "Cicatrices de acné",
-   "archivo": "historias/sec_acne/03.mp4",
-   "nota": "Secuencia Cicatrices de acné 3/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-17",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Cicatrices de acné",
-   "archivo": "historias/sec_acne/04.mp4",
-   "nota": "Secuencia Cicatrices de acné 4/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-17",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Cicatrices de acné",
-   "archivo": "historias/sec_acne/05.mp4",
-   "nota": "Secuencia Cicatrices de acné 5/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-17",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Cicatrices de acné",
-   "archivo": "historias/sec_acne/06.mp4",
-   "nota": "Secuencia Cicatrices de acné 6/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-18",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s05.mp4",
-   "nota": "s05 · Un espacio tranquilo para ti"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-18",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s06.mp4",
-   "nota": "s06 · ¿Quién aplica la sueroterapia?"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-18",
-   "hora": "19",
-   "archivo": "reels/testimonio_rostro_y_cuello.mp4",
-   "nota": "testimonio_rostro_y_cuello",
-   "caption": "“Estoy satisfecha de mis resultados” 💛 Alba, 54 años, nos cuenta su experiencia en WIWA Medical Center con su tratamiento de rostro y cuello. Gracias por confiar en nosotros.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#testimonio #rejuvenecimientofacial #cuello #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-18",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s09.mp4",
-   "nota": "s09 · ¿La sueroterapia es para todo el mundo?"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-19",
-   "hora": "07",
-   "archivo": "reels/labios_naturales.mp4",
-   "nota": "labios_naturales",
-   "caption": "Labios naturales 💋 Ácido hialurónico con medida, para que se vean como tuyos: con más definición, sin exagerar. ¿Qué tal?\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#labiosnaturales #acidohialuronico #labios #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-19",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Criolipólisis",
-   "archivo": "historias/o09.mp4",
-   "nota": "o09 · Grasa localizada, celulitis y flacidez"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-19",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Criolipólisis",
-   "archivo": "historias/o10.mp4",
-   "nota": "o10 · Frío controlado para la grasa localizada"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-19",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Criolipólisis",
-   "archivo": "historias/o33.mp4",
-   "nota": "o33 · ¿La criolipólisis sirve para bajar de peso?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-20",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d07.mp4",
-   "nota": "d07 · Cómo funciona"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-20",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d04.mp4",
-   "nota": "d04 · ¿Cuántas sesiones de depilación láser necesito?"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-20",
-   "hora": "19",
-   "archivo": "reels/fibrosis_despues_de_la_lipo.mp4",
-   "nota": "fibrosis_despues_de_la_lipo",
-   "caption": "Fibrosis después de la lipo: también tiene manejo 🩺 Caso real: paciente con fibrosis dos meses después de una liposucción. Iniciamos tecnología médica basada en energía —radiofrecuencia fraccionada con microagujas— para remodelar la zona. Si te pasó, consulta.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#fibrosis #postlipo #liposuccion #radiofrecuencia #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-20",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d09.mp4",
-   "nota": "d09 · Axilas, piernas, ingle… ¿por cuál empiezas?"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-21",
-   "hora": "07",
-   "archivo": "reels/facial_para_el.mp4",
-   "nota": "facial_para_el",
-   "caption": "Facial para él 🧔 Limpiar, cuidar la piel y trabajar la firmeza de mandíbula y cuello con tecnología médica. Porque la piel de él también se cuida.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#facialparahombres #hombresquesecuidan #cuidadodelapiel #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-21",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Labios en hombres",
-   "archivo": "historias/sec_labios_el/01.mp4",
-   "nota": "Secuencia Labios en hombres 1/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-21",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Labios en hombres",
-   "archivo": "historias/sec_labios_el/02.mp4",
-   "nota": "Secuencia Labios en hombres 2/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-21",
-   "hora": "12",
-   "fuente": "repo",
-   "tema": "Labios en hombres",
-   "archivo": "historias/sec_labios_el/03.mp4",
-   "nota": "Secuencia Labios en hombres 3/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-21",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Labios en hombres",
-   "archivo": "historias/sec_labios_el/04.mp4",
-   "nota": "Secuencia Labios en hombres 4/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-21",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Labios en hombres",
-   "archivo": "historias/sec_labios_el/05.mp4",
-   "nota": "Secuencia Labios en hombres 5/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-21",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Labios en hombres",
-   "archivo": "historias/sec_labios_el/06.mp4",
-   "nota": "Secuencia Labios en hombres 6/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-22",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Limpieza en cabina",
-   "archivo": "historias/sec_cabina/01.mp4",
-   "nota": "Secuencia Limpieza en cabina 1/5"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-22",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Limpieza en cabina",
-   "archivo": "historias/sec_cabina/02.mp4",
-   "nota": "Secuencia Limpieza en cabina 2/5"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-22",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Limpieza en cabina",
-   "archivo": "historias/sec_cabina/03.mp4",
-   "nota": "Secuencia Limpieza en cabina 3/5"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-22",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Limpieza en cabina",
-   "archivo": "historias/sec_cabina/04.mp4",
-   "nota": "Secuencia Limpieza en cabina 4/5"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-22",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Limpieza en cabina",
-   "archivo": "historias/sec_cabina/05.mp4",
-   "nota": "Secuencia Limpieza en cabina 5/5"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-22",
-   "hora": "19",
-   "archivo": "reels/cuello.mp4",
-   "nota": "cuello",
-   "caption": "El cuello no miente… pero también se cuida ✨ Hidratación profunda del cuello con técnica médica, punto a punto, en manos del Dr. Diego Serna.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#cuello #hidratacion #rejuvenecimiento #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-23",
-   "hora": "07",
-   "archivo": "reels/primero_se_dibuja.mp4",
-   "nota": "primero_se_dibuja",
-   "caption": "Primero se dibuja ✏️ Cada zona tiene su medida: el Dr. Serna marca tu rostro línea a línea antes de usar la tecnología. Precisión, sin prisa. Tu rostro, con plano propio.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#firmezafacial #rejuvenecimientofacial #valoracionmedica #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-23",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Valoración facial",
-   "archivo": "historias/sec_valoracion/01.mp4",
-   "nota": "Secuencia Valoración facial 1/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-23",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Valoración facial",
-   "archivo": "historias/sec_valoracion/02.mp4",
-   "nota": "Secuencia Valoración facial 2/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-23",
-   "hora": "12",
-   "fuente": "repo",
-   "tema": "Valoración facial",
-   "archivo": "historias/sec_valoracion/03.mp4",
-   "nota": "Secuencia Valoración facial 3/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-23",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Valoración facial",
-   "archivo": "historias/sec_valoracion/04.mp4",
-   "nota": "Secuencia Valoración facial 4/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-23",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Valoración facial",
-   "archivo": "historias/sec_valoracion/05.mp4",
-   "nota": "Secuencia Valoración facial 5/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-23",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Valoración facial",
-   "archivo": "historias/sec_valoracion/06.mp4",
-   "nota": "Secuencia Valoración facial 6/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-24",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s08.mp4",
-   "nota": "s08 · Bienestar con criterio médico"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-24",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s10.mp4",
-   "nota": "s10 · 3 cosas que debes saber"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-24",
-   "hora": "19",
-   "archivo": "reels/muchas_facetas.mp4",
-   "nota": "muchas_facetas",
-   "caption": "Una piel, muchas facetas ✨ Inyectar, definir, energía y luz: cada técnica tiene su momento, y tu plan las combina según lo que tu piel necesita.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#medicinaestetica #rejuvenecimientofacial #cuidadodelapiel #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-24",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/f_nochebuena.mp4",
-   "nota": "f_nochebuena · Feliz Nochebuena"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-25",
-   "hora": "07",
-   "archivo": "reels/de_perfil.mp4",
-   "nota": "de_perfil",
-   "caption": "De perfil 👤 Cada perfil es único: armonización con precisión, sin prisa y respetando tus rasgos. Se trabaja de frente, de lado y con medida.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#perfilado #armonizacionfacial #acidohialuronico #hombresquesecuidan #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-25",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/f_navidad.mp4",
-   "nota": "f_navidad · Feliz Navidad"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-25",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d10.mp4",
-   "nota": "d10 · Depilación láser también para hombres"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-25",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d11.mp4",
-   "nota": "d11 · ¿Por qué hacerla con un médico?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/01.mp4",
-   "nota": "Secuencia Hollywood Peel 1/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/02.mp4",
-   "nota": "Secuencia Hollywood Peel 2/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "12",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/03.mp4",
-   "nota": "Secuencia Hollywood Peel 3/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/04.mp4",
-   "nota": "Secuencia Hollywood Peel 4/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/05.mp4",
-   "nota": "Secuencia Hollywood Peel 5/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/06.mp4",
-   "nota": "Secuencia Hollywood Peel 6/6"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-26",
-   "hora": "19",
-   "archivo": "reels/hollywood_peel.mp4",
-   "nota": "hollywood_peel",
-   "caption": "El tratamiento de las estrellas ⭐ Karla vino a WIWA Medical Center a vivir el Hollywood Peel: capa de carbón y láser, en manos médicas. Acompáñala.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#hollywoodpeel #carbonpeel #laser #pielluminosa #medicinaestetica #cucuta #wiwamedicalcenter"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-27",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/l08.mp4",
-   "nota": "l08 · En cabina, con valoración médica"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-27",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/l07.mp4",
-   "nota": "l07 · Tres pasos, una sesión"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-27",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/l09.mp4",
-   "nota": "l09 · Tu piel también merece un respiro"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-28",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Radiofrecuencia multipolar",
-   "archivo": "historias/sec_radiofrecuencia/01.mp4",
-   "nota": "Secuencia Radiofrecuencia multipolar 1/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-28",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Radiofrecuencia multipolar",
-   "archivo": "historias/sec_radiofrecuencia/02.mp4",
-   "nota": "Secuencia Radiofrecuencia multipolar 2/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-28",
-   "hora": "12",
-   "fuente": "repo",
-   "tema": "Radiofrecuencia multipolar",
-   "archivo": "historias/sec_radiofrecuencia/03.mp4",
-   "nota": "Secuencia Radiofrecuencia multipolar 3/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-28",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Radiofrecuencia multipolar",
-   "archivo": "historias/sec_radiofrecuencia/04.mp4",
-   "nota": "Secuencia Radiofrecuencia multipolar 4/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-28",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Radiofrecuencia multipolar",
-   "archivo": "historias/sec_radiofrecuencia/05.mp4",
-   "nota": "Secuencia Radiofrecuencia multipolar 5/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-28",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Radiofrecuencia multipolar",
-   "archivo": "historias/sec_radiofrecuencia/06.mp4",
-   "nota": "Secuencia Radiofrecuencia multipolar 6/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-29",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s13.mp4",
-   "nota": "s13 · Medicina con criterio, no una moda"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-29",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s11.mp4",
-   "nota": "s11 · ¿Dónde hacen sueroterapia en Cúcuta?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-29",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s14.mp4",
-   "nota": "s14 · Cómo agendar"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-30",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Trasplante capilar",
-   "archivo": "historias/t1.mp4",
-   "nota": "t1 · Más cabello donde hace falta"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-30",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Trasplante capilar",
-   "archivo": "historias/o13.mp4",
-   "nota": "o13 · ¿Quién hace el trasplante capilar?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-30",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Trasplante capilar",
-   "archivo": "historias/t2.mp4",
-   "nota": "t2 · ¿Por dónde empieza un trasplante capilar?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-31",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d08.mp4",
-   "nota": "d08 · ¿Cuánto cuesta la depilación láser?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-31",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d13.mp4",
-   "nota": "d13 · ¿Cansada de la cuchilla?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-31",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/f_fin.mp4",
-   "nota": "f_fin · Gracias, 2026"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-01",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/f_ano.mp4",
-   "nota": "f_ano · Feliz 2027"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-01",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/l11.mp4",
-   "nota": "l11 · Piel limpia, piel hidratada"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-01",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Limpieza facial",
-   "archivo": "historias/l13.mp4",
-   "nota": "l13 · ¿Hace cuánto no le das un respiro a tu piel?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-02",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Pérdida de peso",
-   "archivo": "historias/o11.mp4",
-   "nota": "o11 · Bajar de peso con un médico"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-02",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Pérdida de peso",
-   "archivo": "historias/w1.mp4",
-   "nota": "w1 · ¿Cómo miden tu avance al bajar de peso?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-02",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Pérdida de peso",
-   "archivo": "historias/w2.mp4",
-   "nota": "w2 · ¿Se puede combinar con tratamientos corporales?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-03",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Termolifting",
-   "archivo": "historias/sec_termolifting/01.mp4",
-   "nota": "Secuencia Termolifting 1/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-03",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Termolifting",
-   "archivo": "historias/sec_termolifting/02.mp4",
-   "nota": "Secuencia Termolifting 2/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-03",
-   "hora": "12",
-   "fuente": "repo",
-   "tema": "Termolifting",
-   "archivo": "historias/sec_termolifting/03.mp4",
-   "nota": "Secuencia Termolifting 3/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-03",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Termolifting",
-   "archivo": "historias/sec_termolifting/04.mp4",
-   "nota": "Secuencia Termolifting 4/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-03",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Termolifting",
-   "archivo": "historias/sec_termolifting/05.mp4",
-   "nota": "Secuencia Termolifting 5/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-03",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Termolifting",
-   "archivo": "historias/sec_termolifting/06.mp4",
-   "nota": "Secuencia Termolifting 6/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-04",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Hilos tensores",
-   "archivo": "historias/h1.mp4",
-   "nota": "h1 · Lifting sin cirugía"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-04",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Hilos tensores",
-   "archivo": "historias/o18.mp4",
-   "nota": "o18 · ¿Qué son los hilos tensores?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-04",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Hilos tensores",
-   "archivo": "historias/h2.mp4",
-   "nota": "h2 · ¿Los hilos reemplazan un lifting quirúrgico?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-05",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina_ella/01.mp4",
-   "nota": "Secuencia Toxina en ella 1/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-05",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina_ella/02.mp4",
-   "nota": "Secuencia Toxina en ella 2/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-05",
-   "hora": "12",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina_ella/03.mp4",
-   "nota": "Secuencia Toxina en ella 3/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-05",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina_ella/04.mp4",
-   "nota": "Secuencia Toxina en ella 4/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-05",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina_ella/05.mp4",
-   "nota": "Secuencia Toxina en ella 5/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2027-01-05",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Toxina botulínica",
-   "archivo": "historias/sec_toxina_ella/06.mp4",
-   "nota": "Secuencia Toxina en ella 6/6"
-  }
- ]
+  "cuenta": "wiwamed.co",
+  "cola": [
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-26",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "18063009698654429",
+      "nota": "Mitos y verdades de la toxina"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-27",
+      "hora": "09",
+      "fuente": "instagram",
+      "ig_media_id": "18111114779617118",
+      "nota": "Depilación láser: no en cualquier manos"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-27",
+      "hora": "13",
+      "fuente": "reel_de",
+      "reel_fecha": "2026-11-26",
+      "reel_hora": "13",
+      "nota": "Compartir reel publicado: Flacidez infrarrojo (Business Suite)"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-11-27",
+      "hora": "19",
+      "archivo": "reels/labios_frente.mp4",
+      "caption": "2 en 1 ✨ Labios + frente en un solo protocolo: ácido hialurónico para darle volumen y proyección a tus labios y toxina botulínica para suavizar las líneas de expresión de la frente. Beneficio de temporada, solo por pocos días.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#labios #toxinabotulinica #acidohialuronico #armonizacionfacial #medicinaestetica #cucuta #wiwamedicalcenter",
+      "nota": "labios_frente"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-27",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "17869770447659672",
+      "nota": "Hábitos que envejecen la piel"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-28",
+      "hora": "09",
+      "fuente": "reel_de",
+      "reel_fecha": "2026-11-27",
+      "reel_hora": "19",
+      "nota": "Compartir reel publicado: labios_frente"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-28",
+      "hora": "13",
+      "fuente": "instagram",
+      "ig_media_id": "18204789604343210",
+      "nota": "Corporal: el inicio del cambio"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-11-28",
+      "hora": "19",
+      "archivo": "reels/seis_sesiones.mp4",
+      "caption": "Frena aquí si quieres rejuvenecer tu rostro antes de que termine el año ✋ 6 sesiones para tensar, tonificar y mejorar la calidad de tu piel + 1 sesión completa de toxina botulínica para las líneas de expresión. Beneficio exclusivo de temporada, con respaldo médico.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#rejuvenecimientofacial #toxinabotulinica #flacidez #medicinaestetica #cucuta #wiwamedicalcenter",
+      "nota": "seis_sesiones"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-28",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "18023976512869654",
+      "nota": "Perfila tu nariz sin cirugía"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-29",
+      "hora": "09",
+      "fuente": "reel_de",
+      "reel_fecha": "2026-11-28",
+      "reel_hora": "19",
+      "nota": "Compartir reel publicado: seis_sesiones"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-29",
+      "hora": "13",
+      "fuente": "instagram",
+      "ig_media_id": "17891374818435993",
+      "nota": "Fatiga: sueroterapia"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-11-29",
+      "hora": "19",
+      "archivo": "reels/regalate.mp4",
+      "caption": "Antes de que se termine el año, regálate ese cambio que llevas postergando 🎁 Protocolos de fin de año que combinan ácido hialurónico para voluminizar y perfilar tus labios y toxina botulínica para las líneas de expresión: armonía para tu rostro.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#regalate #labios #toxinabotulinica #armonizacionfacial #medicinaestetica #cucuta #wiwamedicalcenter",
+      "nota": "regalate"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-29",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "18444456745182513",
+      "nota": "Hilos PDO / colágeno"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-30",
+      "hora": "09",
+      "fuente": "reel_de",
+      "reel_fecha": "2026-11-29",
+      "reel_hora": "19",
+      "nota": "Compartir reel publicado: regalate"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-30",
+      "hora": "13",
+      "fuente": "instagram",
+      "ig_media_id": "18418526791148424",
+      "nota": "Cicatrices de acné"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-11-30",
+      "hora": "19",
+      "archivo": "reels/tres_mentiras.mp4",
+      "caption": "3 mentiras que te dijeron sobre la toxina botulínica ❌ Que deja la cara paralizada, que si la dejas te arrugas más y que es solo para personas mayores. El Dr. Diego Serna te lo explica con criterio médico.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#toxinabotulinica #mitosyverdades #prevencion #medicinaestetica #cucuta #wiwamedicalcenter",
+      "nota": "tres_mentiras"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-11-30",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "18146947750484942",
+      "nota": "Depilación láser masculina"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-01",
+      "hora": "09",
+      "fuente": "reel_de",
+      "reel_fecha": "2026-11-30",
+      "reel_hora": "19",
+      "nota": "Compartir reel publicado: tres_mentiras"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-01",
+      "hora": "13",
+      "fuente": "reel_de",
+      "reel_fecha": "2026-11-30",
+      "reel_hora": "13",
+      "nota": "Compartir reel publicado: Labios y contorno (Business Suite)"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-01",
+      "hora": "19",
+      "archivo": "reels/gluteos.mp4",
+      "caption": "¿Glúteos con más forma, proyección y firmeza sin prótesis y sin incapacidad? 🍑 Bioestimuladores de colágeno para la calidad de la piel y la celulitis + electroestimulación para la tonicidad muscular. Colágeno + músculo = firmeza.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#gluteos #bioestimuladores #colageno #celulitis #medicinaestetica #cucuta #wiwamedicalcenter",
+      "nota": "gluteos"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-01",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "18095670514923247",
+      "nota": "Labios: rejuvenecer"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-02",
+      "hora": "09",
+      "fuente": "reel_de",
+      "reel_fecha": "2026-12-01",
+      "reel_hora": "19",
+      "nota": "Compartir reel publicado: gluteos"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-02",
+      "hora": "13",
+      "fuente": "reel_de",
+      "reel_fecha": "2026-12-01",
+      "reel_hora": "13",
+      "nota": "Compartir reel publicado: Cicatriz láser CO2 (Business Suite)"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-02",
+      "hora": "19",
+      "archivo": "reels/error_30.mp4",
+      "caption": "El error más común después de los 30: esperar a que se marque la arruga para empezar a cuidarte ⏳ La medicina estética moderna es para prevenir y mantener el colágeno activo de tu piel. Envejece sin que nadie note qué te haces y sin cirugía.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#prevencion #colageno #antienvejecimiento #medicinaestetica #cucuta #wiwamedicalcenter",
+      "nota": "error_30"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-03",
+      "hora": "13",
+      "fuente": "instagram",
+      "ig_media_id": "18069287579264944",
+      "nota": "Postoperatorio seguro"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-03",
+      "hora": "19",
+      "archivo": "reels/nueva_era.mp4",
+      "caption": "La nueva era de los inyectables 💉✨ Resultados naturales e imperceptibles: preventivo, personalizado y planificado. Mejorar volúmenes, soporte y calidad de piel respetando tu anatomía, nunca distorsionar tu rostro.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#inyectables #resultadosnaturales #armonizacionfacial #medicinaestetica #cucuta #wiwamedicalcenter",
+      "nota": "nueva_era"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-03",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "17975293697898305",
+      "nota": "Conoce al Dr. Diego Serna"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-04",
+      "hora": "09",
+      "fuente": "reel_de",
+      "reel_fecha": "2026-12-03",
+      "reel_hora": "19",
+      "nota": "Compartir reel publicado: nueva_era"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-04",
+      "hora": "13",
+      "fuente": "instagram",
+      "ig_media_id": "18053064353107215",
+      "nota": "Protector solar todos los días"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-04",
+      "hora": "19",
+      "archivo": "reels/abdomen.mp4",
+      "caption": "No llegues a las fiestas de fin de año ocultando tu abdomen con fajas o ropa holgada 🎄 Todavía estás a tiempo de trabajar esa grasa localizada sin quirófano ni incapacidad, con tecnologías médicas y criolipólisis, para recuperar tu cintura.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#abdomen #grasalocalizada #criolipolisis #sinquirofano #medicinaestetica #cucuta #wiwamedicalcenter",
+      "nota": "abdomen"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-04",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "18141381706515050",
+      "nota": "Rinomodelación"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-05",
+      "hora": "09",
+      "fuente": "reel_de",
+      "reel_fecha": "2026-12-04",
+      "reel_hora": "19",
+      "nota": "Compartir reel publicado: abdomen"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-05",
+      "hora": "13",
+      "fuente": "instagram",
+      "ig_media_id": "17948408700256116",
+      "nota": "Adiós a la cuchilla"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-05",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "18133117540823383",
+      "nota": "Esto hacemos en WIWA"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-06",
+      "hora": "09",
+      "fuente": "instagram",
+      "ig_media_id": "17873108583645784",
+      "nota": "Una nueva era de bienestar (web)"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-06",
+      "hora": "13",
+      "fuente": "instagram",
+      "ig_media_id": "17883343650547051",
+      "nota": "Pacientes reales"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-06",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "18073766732606524",
+      "nota": "Criolipólisis resultado real"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-07",
+      "hora": "09",
+      "fuente": "instagram",
+      "ig_media_id": "17946850593365221",
+      "nota": "No es magia"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-07",
+      "hora": "13",
+      "fuente": "instagram",
+      "ig_media_id": "18511856077103600",
+      "nota": "Dos jeringas de ácido hialurónico"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-07",
+      "hora": "20",
+      "fuente": "instagram",
+      "ig_media_id": "18113768600612548",
+      "nota": "Rostro y cuello"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-08",
+      "hora": "09",
+      "fuente": "instagram",
+      "ig_media_id": "18028345436869779",
+      "nota": "Axilas Q-Switch + IPL"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-08",
+      "hora": "13",
+      "fuente": "instagram",
+      "ig_media_id": "18172138009479193",
+      "nota": "Párpados CO2 + HIFU"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-08",
+      "hora": "19",
+      "archivo": "reels/sueroterapia_pro.mp4",
+      "nota": "sueroterapia_pro",
+      "caption": "Sueroterapia biológica: medicina con criterio, no una moda 💧 Antes de cualquier suero hay una valoración médica: el médico revisa tu historia y decide si es para ti. Se aplica en la clínica, en sillón reclinable, con el equipo del Dr. Diego Serna.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#sueroterapia #bienestar #medicinaestetica #valoracionmedica #cucuta #wiwamedicalcenter"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-08",
+      "hora": "20",
+      "fuente": "repo",
+      "archivo": "historias/o29.mp4",
+      "nota": "Día láser · o29 ¿Qué es el láser CO2?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-09",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s01.mp4",
+      "nota": "s01 · Sueroterapia biológica"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-09",
+      "hora": "13",
+      "fuente": "repo_secuencia",
+      "tema": "Sueroterapia",
+      "archivos": [
+        "historias/sec_sueroterapia/01.mp4",
+        "historias/sec_sueroterapia/02.mp4",
+        "historias/sec_sueroterapia/03.mp4",
+        "historias/sec_sueroterapia/04.mp4",
+        "historias/sec_sueroterapia/05.mp4"
+      ],
+      "nota": "Secuencia Sueroterapia"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-09",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s03.mp4",
+      "nota": "s03 · ¿Qué pasa antes de una sueroterapia?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-10",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/d01.mp4",
+      "nota": "d01 · Menos vello, con criterio médico"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-10",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/d02.mp4",
+      "nota": "d02 · ¿Qué zonas puedes tratar?"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-10",
+      "hora": "19",
+      "archivo": "reels/hidratacion_facial.mp4",
+      "nota": "hidratacion_facial",
+      "caption": "Más que una limpieza: hidratación facial médica 💧 Tres pasos —limpiar, exfoliar e hidratar— en unos 30 minutos, explicados por el Dr. Diego Serna, médico especialista en medicina estética.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#hidratacionfacial #cuidadodelapiel #medicinaestetica #skincare #cucuta #wiwamedicalcenter",
+      "portada": "portadas/hidratacion_facial.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-10",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/d05.mp4",
+      "nota": "d05 · Empieza hoy tu depilación láser"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-11",
+      "hora": "07",
+      "archivo": "reels/cada_caso_su_plan.mp4",
+      "nota": "cada_caso_su_plan",
+      "caption": "¿Solo cirugía? No siempre ✨ Hoy empieza un caso de abdomen: estrías, flacidez y contorno, con un plan de tratamiento a largo plazo y tecnología médica de microagujas con radiofrecuencia. Cada caso tiene su propio plan. Acompáñanos.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#abdomen #estrias #flacidez #radiofrecuencia #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/cada_caso_su_plan.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-11",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/l01.mp4",
+      "nota": "l01 · Limpia, extrae e hidrata en una sesión"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-11",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/l06.mp4",
+      "nota": "l06 · Tu piel, lista para diciembre"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-11",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/l03.mp4",
+      "nota": "l03 · ¿Tu piel la necesita?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-12",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina/01.mp4",
+      "nota": "Secuencia Toxina botulínica 1/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-12",
+      "hora": "10",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina/02.mp4",
+      "nota": "Secuencia Toxina botulínica 2/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-12",
+      "hora": "12",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina/03.mp4",
+      "nota": "Secuencia Toxina botulínica 3/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-12",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina/04.mp4",
+      "nota": "Secuencia Toxina botulínica 4/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-12",
+      "hora": "16",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina/05.mp4",
+      "nota": "Secuencia Toxina botulínica 5/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-12",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina/06.mp4",
+      "nota": "Secuencia Toxina botulínica 6/6"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-12",
+      "hora": "19",
+      "archivo": "reels/tip_del_dr_serna.mp4",
+      "nota": "tip_del_dr_serna",
+      "caption": "El tip del Dr. Serna 👨‍⚕️ Rejuvenecimiento facial en hombres: bioestimulador de colágeno para la firmeza y toxina botulínica para las líneas de expresión de la frente, el entrecejo y las patas de gallina. Todo empieza con una valoración médica especializada.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#rejuvenecimientofacial #toxinabotulinica #bioestimuladores #hombres #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/tip_del_dr_serna.jpg"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-13",
+      "hora": "07",
+      "archivo": "reels/ellos_tambien.mp4",
+      "nota": "ellos_tambien",
+      "caption": "Ellos también se cuidan 💪 Volumen y firmeza en el rostro con ácido hialurónico y un bioestimulador de colágeno, aplicados por el Dr. Diego Serna. Cuidarse no tiene género.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#hombresquesecuidan #acidohialuronico #bioestimuladores #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/ellos_tambien.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-13",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s02.mp4",
+      "nota": "s02 · Así es tu sesión en WIWA"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-13",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s04.mp4",
+      "nota": "s04 · Paso a paso"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-13",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s07.mp4",
+      "nota": "s07 · Diciembre también es para cuidarte"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-14",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "HIFU",
+      "archivo": "historias/o07.mp4",
+      "nota": "o07 · Efecto tensor sin agujas"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-14",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "HIFU",
+      "archivo": "historias/o36.mp4",
+      "nota": "o36 · ¿Qué es el HIFU?"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-14",
+      "hora": "19",
+      "archivo": "reels/el_doctor_de_los_ninos.mp4",
+      "nota": "el_doctor_de_los_ninos",
+      "caption": "Él cuida a los niños de Cúcuta… y hoy vino a cuidarse él 🩺 Un pediatra de la ciudad confía su rejuvenecimiento de piel al Dr. Diego Serna. Porque cuidarse no tiene edad.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#rejuvenecimiento #cuidarsenotieneedad #hombresquesecuidan #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/el_doctor_de_los_ninos.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-14",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "HIFU",
+      "archivo": "historias/o08.mp4",
+      "nota": "o08 · ¿Se puede tratar la papada sin cirugía?"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-15",
+      "hora": "07",
+      "archivo": "reels/ojeras.mp4",
+      "nota": "ojeras",
+      "caption": "Mirada descansada 👁️ Tratamiento de ojeras punto a punto, con calma y con criterio médico. Primero se valora tu mirada; después se decide qué necesita.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#ojeras #miradadescansada #acidohialuronico #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/ojeras.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-15",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/sec_depilacion/01.mp4",
+      "nota": "Secuencia Depilación láser 1/4"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-15",
+      "hora": "12",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/sec_depilacion/02.mp4",
+      "nota": "Secuencia Depilación láser 2/4"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-15",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/sec_depilacion/03.mp4",
+      "nota": "Secuencia Depilación láser 3/4"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-15",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/sec_depilacion/04.mp4",
+      "nota": "Secuencia Depilación láser 4/4"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-16",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/sec_limpieza/01.mp4",
+      "nota": "Secuencia Limpieza facial 1/5"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-16",
+      "hora": "10",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/sec_limpieza/02.mp4",
+      "nota": "Secuencia Limpieza facial 2/5"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-16",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/sec_limpieza/03.mp4",
+      "nota": "Secuencia Limpieza facial 3/5"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-16",
+      "hora": "16",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/sec_limpieza/04.mp4",
+      "nota": "Secuencia Limpieza facial 4/5"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-16",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/sec_limpieza/05.mp4",
+      "nota": "Secuencia Limpieza facial 5/5"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-16",
+      "hora": "19",
+      "archivo": "reels/un_respiro_para_tu_piel.mp4",
+      "nota": "un_respiro_para_tu_piel",
+      "caption": "Un respiro para tu piel 🌿 Limpiar, exfoliar, hidratar y luz: una pausa en cabina para que tu piel —y tú— respiren.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#limpiezafacial #cuidadodelapiel #skincare #bienestar #cucuta #wiwamedicalcenter",
+      "portada": "portadas/un_respiro_para_tu_piel.jpg"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-17",
+      "hora": "07",
+      "archivo": "reels/microagujas.mp4",
+      "nota": "microagujas",
+      "caption": "Tu piel, punto a punto ✨ Microagujas médicas para trabajar la textura, los poros y las marcas del acné, con valoración previa. Tecnología de última generación en manos médicas.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#microagujas #cicatricesdeacne #poros #texturadelapiel #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/microagujas.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-17",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Cicatrices de acné",
+      "archivo": "historias/sec_acne/01.mp4",
+      "nota": "Secuencia Cicatrices de acné 1/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-17",
+      "hora": "10",
+      "fuente": "repo",
+      "tema": "Cicatrices de acné",
+      "archivo": "historias/sec_acne/02.mp4",
+      "nota": "Secuencia Cicatrices de acné 2/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-17",
+      "hora": "12",
+      "fuente": "repo",
+      "tema": "Cicatrices de acné",
+      "archivo": "historias/sec_acne/03.mp4",
+      "nota": "Secuencia Cicatrices de acné 3/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-17",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Cicatrices de acné",
+      "archivo": "historias/sec_acne/04.mp4",
+      "nota": "Secuencia Cicatrices de acné 4/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-17",
+      "hora": "16",
+      "fuente": "repo",
+      "tema": "Cicatrices de acné",
+      "archivo": "historias/sec_acne/05.mp4",
+      "nota": "Secuencia Cicatrices de acné 5/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-17",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Cicatrices de acné",
+      "archivo": "historias/sec_acne/06.mp4",
+      "nota": "Secuencia Cicatrices de acné 6/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-18",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s05.mp4",
+      "nota": "s05 · Un espacio tranquilo para ti"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-18",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s06.mp4",
+      "nota": "s06 · ¿Quién aplica la sueroterapia?"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-18",
+      "hora": "19",
+      "archivo": "reels/testimonio_rostro_y_cuello.mp4",
+      "nota": "testimonio_rostro_y_cuello",
+      "caption": "“Estoy satisfecha de mis resultados” 💛 Alba, 54 años, nos cuenta su experiencia en WIWA Medical Center con su tratamiento de rostro y cuello. Gracias por confiar en nosotros.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#testimonio #rejuvenecimientofacial #cuello #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/testimonio_rostro_y_cuello.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-18",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s09.mp4",
+      "nota": "s09 · ¿La sueroterapia es para todo el mundo?"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-19",
+      "hora": "07",
+      "archivo": "reels/labios_naturales.mp4",
+      "nota": "labios_naturales",
+      "caption": "Labios naturales 💋 Ácido hialurónico con medida, para que se vean como tuyos: con más definición, sin exagerar. ¿Qué tal?\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#labiosnaturales #acidohialuronico #labios #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/labios_naturales.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-19",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Criolipólisis",
+      "archivo": "historias/o09.mp4",
+      "nota": "o09 · Grasa localizada, celulitis y flacidez"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-19",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Criolipólisis",
+      "archivo": "historias/o10.mp4",
+      "nota": "o10 · Frío controlado para la grasa localizada"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-19",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Criolipólisis",
+      "archivo": "historias/o33.mp4",
+      "nota": "o33 · ¿La criolipólisis sirve para bajar de peso?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-20",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/d07.mp4",
+      "nota": "d07 · Cómo funciona"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-20",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/d04.mp4",
+      "nota": "d04 · ¿Cuántas sesiones de depilación láser necesito?"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-20",
+      "hora": "19",
+      "archivo": "reels/fibrosis_despues_de_la_lipo.mp4",
+      "nota": "fibrosis_despues_de_la_lipo",
+      "caption": "Fibrosis después de la lipo: también tiene manejo 🩺 Caso real: paciente con fibrosis dos meses después de una liposucción. Iniciamos tecnología médica basada en energía —radiofrecuencia fraccionada con microagujas— para remodelar la zona. Si te pasó, consulta.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#fibrosis #postlipo #liposuccion #radiofrecuencia #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/fibrosis_despues_de_la_lipo.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-20",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/d09.mp4",
+      "nota": "d09 · Axilas, piernas, ingle… ¿por cuál empiezas?"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-21",
+      "hora": "07",
+      "archivo": "reels/facial_para_el.mp4",
+      "nota": "facial_para_el",
+      "caption": "Facial para él 🧔 Limpiar, cuidar la piel y trabajar la firmeza de mandíbula y cuello con tecnología médica. Porque la piel de él también se cuida.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#facialparahombres #hombresquesecuidan #cuidadodelapiel #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/facial_para_el.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-21",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Labios en hombres",
+      "archivo": "historias/sec_labios_el/01.mp4",
+      "nota": "Secuencia Labios en hombres 1/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-21",
+      "hora": "10",
+      "fuente": "repo",
+      "tema": "Labios en hombres",
+      "archivo": "historias/sec_labios_el/02.mp4",
+      "nota": "Secuencia Labios en hombres 2/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-21",
+      "hora": "12",
+      "fuente": "repo",
+      "tema": "Labios en hombres",
+      "archivo": "historias/sec_labios_el/03.mp4",
+      "nota": "Secuencia Labios en hombres 3/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-21",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Labios en hombres",
+      "archivo": "historias/sec_labios_el/04.mp4",
+      "nota": "Secuencia Labios en hombres 4/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-21",
+      "hora": "16",
+      "fuente": "repo",
+      "tema": "Labios en hombres",
+      "archivo": "historias/sec_labios_el/05.mp4",
+      "nota": "Secuencia Labios en hombres 5/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-21",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Labios en hombres",
+      "archivo": "historias/sec_labios_el/06.mp4",
+      "nota": "Secuencia Labios en hombres 6/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-22",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Limpieza en cabina",
+      "archivo": "historias/sec_cabina/01.mp4",
+      "nota": "Secuencia Limpieza en cabina 1/5"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-22",
+      "hora": "10",
+      "fuente": "repo",
+      "tema": "Limpieza en cabina",
+      "archivo": "historias/sec_cabina/02.mp4",
+      "nota": "Secuencia Limpieza en cabina 2/5"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-22",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Limpieza en cabina",
+      "archivo": "historias/sec_cabina/03.mp4",
+      "nota": "Secuencia Limpieza en cabina 3/5"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-22",
+      "hora": "16",
+      "fuente": "repo",
+      "tema": "Limpieza en cabina",
+      "archivo": "historias/sec_cabina/04.mp4",
+      "nota": "Secuencia Limpieza en cabina 4/5"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-22",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Limpieza en cabina",
+      "archivo": "historias/sec_cabina/05.mp4",
+      "nota": "Secuencia Limpieza en cabina 5/5"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-22",
+      "hora": "19",
+      "archivo": "reels/cuello.mp4",
+      "nota": "cuello",
+      "caption": "El cuello no miente… pero también se cuida ✨ Hidratación profunda del cuello con técnica médica, punto a punto, en manos del Dr. Diego Serna.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#cuello #hidratacion #rejuvenecimiento #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/cuello.jpg"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-23",
+      "hora": "07",
+      "archivo": "reels/primero_se_dibuja.mp4",
+      "nota": "primero_se_dibuja",
+      "caption": "Primero se dibuja ✏️ Cada zona tiene su medida: el Dr. Serna marca tu rostro línea a línea antes de usar la tecnología. Precisión, sin prisa. Tu rostro, con plano propio.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#firmezafacial #rejuvenecimientofacial #valoracionmedica #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/primero_se_dibuja.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-23",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Valoración facial",
+      "archivo": "historias/sec_valoracion/01.mp4",
+      "nota": "Secuencia Valoración facial 1/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-23",
+      "hora": "10",
+      "fuente": "repo",
+      "tema": "Valoración facial",
+      "archivo": "historias/sec_valoracion/02.mp4",
+      "nota": "Secuencia Valoración facial 2/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-23",
+      "hora": "12",
+      "fuente": "repo",
+      "tema": "Valoración facial",
+      "archivo": "historias/sec_valoracion/03.mp4",
+      "nota": "Secuencia Valoración facial 3/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-23",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Valoración facial",
+      "archivo": "historias/sec_valoracion/04.mp4",
+      "nota": "Secuencia Valoración facial 4/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-23",
+      "hora": "16",
+      "fuente": "repo",
+      "tema": "Valoración facial",
+      "archivo": "historias/sec_valoracion/05.mp4",
+      "nota": "Secuencia Valoración facial 5/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-23",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Valoración facial",
+      "archivo": "historias/sec_valoracion/06.mp4",
+      "nota": "Secuencia Valoración facial 6/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-24",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s08.mp4",
+      "nota": "s08 · Bienestar con criterio médico"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-24",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s10.mp4",
+      "nota": "s10 · 3 cosas que debes saber"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-24",
+      "hora": "19",
+      "archivo": "reels/muchas_facetas.mp4",
+      "nota": "muchas_facetas",
+      "caption": "Una piel, muchas facetas ✨ Inyectar, definir, energía y luz: cada técnica tiene su momento, y tu plan las combina según lo que tu piel necesita.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#medicinaestetica #rejuvenecimientofacial #cuidadodelapiel #cucuta #wiwamedicalcenter",
+      "portada": "portadas/muchas_facetas.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-24",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/f_nochebuena.mp4",
+      "nota": "f_nochebuena · Feliz Nochebuena"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-25",
+      "hora": "07",
+      "archivo": "reels/de_perfil.mp4",
+      "nota": "de_perfil",
+      "caption": "De perfil 👤 Cada perfil es único: armonización con precisión, sin prisa y respetando tus rasgos. Se trabaja de frente, de lado y con medida.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#perfilado #armonizacionfacial #acidohialuronico #hombresquesecuidan #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/de_perfil.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-25",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/f_navidad.mp4",
+      "nota": "f_navidad · Feliz Navidad"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-25",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/d10.mp4",
+      "nota": "d10 · Depilación láser también para hombres"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-25",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/d11.mp4",
+      "nota": "d11 · ¿Por qué hacerla con un médico?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-26",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Hollywood Peel",
+      "archivo": "historias/sec_hollywood/01.mp4",
+      "nota": "Secuencia Hollywood Peel 1/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-26",
+      "hora": "10",
+      "fuente": "repo",
+      "tema": "Hollywood Peel",
+      "archivo": "historias/sec_hollywood/02.mp4",
+      "nota": "Secuencia Hollywood Peel 2/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-26",
+      "hora": "12",
+      "fuente": "repo",
+      "tema": "Hollywood Peel",
+      "archivo": "historias/sec_hollywood/03.mp4",
+      "nota": "Secuencia Hollywood Peel 3/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-26",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Hollywood Peel",
+      "archivo": "historias/sec_hollywood/04.mp4",
+      "nota": "Secuencia Hollywood Peel 4/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-26",
+      "hora": "16",
+      "fuente": "repo",
+      "tema": "Hollywood Peel",
+      "archivo": "historias/sec_hollywood/05.mp4",
+      "nota": "Secuencia Hollywood Peel 5/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-26",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Hollywood Peel",
+      "archivo": "historias/sec_hollywood/06.mp4",
+      "nota": "Secuencia Hollywood Peel 6/6"
+    },
+    {
+      "tipo": "reel",
+      "fecha": "2026-12-26",
+      "hora": "19",
+      "archivo": "reels/hollywood_peel.mp4",
+      "nota": "hollywood_peel",
+      "caption": "El tratamiento de las estrellas ⭐ Karla vino a WIWA Medical Center a vivir el Hollywood Peel: capa de carbón y láser, en manos médicas. Acompáñala.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#hollywoodpeel #carbonpeel #laser #pielluminosa #medicinaestetica #cucuta #wiwamedicalcenter",
+      "portada": "portadas/hollywood_peel.jpg"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-27",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/l08.mp4",
+      "nota": "l08 · En cabina, con valoración médica"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-27",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/l07.mp4",
+      "nota": "l07 · Tres pasos, una sesión"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-27",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/l09.mp4",
+      "nota": "l09 · Tu piel también merece un respiro"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-28",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Radiofrecuencia multipolar",
+      "archivo": "historias/sec_radiofrecuencia/01.mp4",
+      "nota": "Secuencia Radiofrecuencia multipolar 1/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-28",
+      "hora": "10",
+      "fuente": "repo",
+      "tema": "Radiofrecuencia multipolar",
+      "archivo": "historias/sec_radiofrecuencia/02.mp4",
+      "nota": "Secuencia Radiofrecuencia multipolar 2/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-28",
+      "hora": "12",
+      "fuente": "repo",
+      "tema": "Radiofrecuencia multipolar",
+      "archivo": "historias/sec_radiofrecuencia/03.mp4",
+      "nota": "Secuencia Radiofrecuencia multipolar 3/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-28",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Radiofrecuencia multipolar",
+      "archivo": "historias/sec_radiofrecuencia/04.mp4",
+      "nota": "Secuencia Radiofrecuencia multipolar 4/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-28",
+      "hora": "16",
+      "fuente": "repo",
+      "tema": "Radiofrecuencia multipolar",
+      "archivo": "historias/sec_radiofrecuencia/05.mp4",
+      "nota": "Secuencia Radiofrecuencia multipolar 5/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-28",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Radiofrecuencia multipolar",
+      "archivo": "historias/sec_radiofrecuencia/06.mp4",
+      "nota": "Secuencia Radiofrecuencia multipolar 6/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-29",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s13.mp4",
+      "nota": "s13 · Medicina con criterio, no una moda"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-29",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s11.mp4",
+      "nota": "s11 · ¿Dónde hacen sueroterapia en Cúcuta?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-29",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Sueroterapia",
+      "archivo": "historias/s14.mp4",
+      "nota": "s14 · Cómo agendar"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-30",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Trasplante capilar",
+      "archivo": "historias/t1.mp4",
+      "nota": "t1 · Más cabello donde hace falta"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-30",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Trasplante capilar",
+      "archivo": "historias/o13.mp4",
+      "nota": "o13 · ¿Quién hace el trasplante capilar?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-30",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Trasplante capilar",
+      "archivo": "historias/t2.mp4",
+      "nota": "t2 · ¿Por dónde empieza un trasplante capilar?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-31",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/d08.mp4",
+      "nota": "d08 · ¿Cuánto cuesta la depilación láser?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-31",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/d13.mp4",
+      "nota": "d13 · ¿Cansada de la cuchilla?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2026-12-31",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Depilación láser",
+      "archivo": "historias/f_fin.mp4",
+      "nota": "f_fin · Gracias, 2026"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-01",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/f_ano.mp4",
+      "nota": "f_ano · Feliz 2027"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-01",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/l11.mp4",
+      "nota": "l11 · Piel limpia, piel hidratada"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-01",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Limpieza facial",
+      "archivo": "historias/l13.mp4",
+      "nota": "l13 · ¿Hace cuánto no le das un respiro a tu piel?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-02",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Pérdida de peso",
+      "archivo": "historias/o11.mp4",
+      "nota": "o11 · Bajar de peso con un médico"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-02",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Pérdida de peso",
+      "archivo": "historias/w1.mp4",
+      "nota": "w1 · ¿Cómo miden tu avance al bajar de peso?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-02",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Pérdida de peso",
+      "archivo": "historias/w2.mp4",
+      "nota": "w2 · ¿Se puede combinar con tratamientos corporales?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-03",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Termolifting",
+      "archivo": "historias/sec_termolifting/01.mp4",
+      "nota": "Secuencia Termolifting 1/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-03",
+      "hora": "10",
+      "fuente": "repo",
+      "tema": "Termolifting",
+      "archivo": "historias/sec_termolifting/02.mp4",
+      "nota": "Secuencia Termolifting 2/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-03",
+      "hora": "12",
+      "fuente": "repo",
+      "tema": "Termolifting",
+      "archivo": "historias/sec_termolifting/03.mp4",
+      "nota": "Secuencia Termolifting 3/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-03",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Termolifting",
+      "archivo": "historias/sec_termolifting/04.mp4",
+      "nota": "Secuencia Termolifting 4/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-03",
+      "hora": "16",
+      "fuente": "repo",
+      "tema": "Termolifting",
+      "archivo": "historias/sec_termolifting/05.mp4",
+      "nota": "Secuencia Termolifting 5/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-03",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Termolifting",
+      "archivo": "historias/sec_termolifting/06.mp4",
+      "nota": "Secuencia Termolifting 6/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-04",
+      "hora": "09",
+      "fuente": "repo",
+      "tema": "Hilos tensores",
+      "archivo": "historias/h1.mp4",
+      "nota": "h1 · Lifting sin cirugía"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-04",
+      "hora": "13",
+      "fuente": "repo",
+      "tema": "Hilos tensores",
+      "archivo": "historias/o18.mp4",
+      "nota": "o18 · ¿Qué son los hilos tensores?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-04",
+      "hora": "20",
+      "fuente": "repo",
+      "tema": "Hilos tensores",
+      "archivo": "historias/h2.mp4",
+      "nota": "h2 · ¿Los hilos reemplazan un lifting quirúrgico?"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-05",
+      "hora": "08",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina_ella/01.mp4",
+      "nota": "Secuencia Toxina en ella 1/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-05",
+      "hora": "10",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina_ella/02.mp4",
+      "nota": "Secuencia Toxina en ella 2/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-05",
+      "hora": "12",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina_ella/03.mp4",
+      "nota": "Secuencia Toxina en ella 3/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-05",
+      "hora": "14",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina_ella/04.mp4",
+      "nota": "Secuencia Toxina en ella 4/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-05",
+      "hora": "16",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina_ella/05.mp4",
+      "nota": "Secuencia Toxina en ella 5/6"
+    },
+    {
+      "tipo": "historia",
+      "fecha": "2027-01-05",
+      "hora": "18",
+      "fuente": "repo",
+      "tema": "Toxina botulínica",
+      "archivo": "historias/sec_toxina_ella/06.mp4",
+      "nota": "Secuencia Toxina en ella 6/6"
+    }
+  ]
 }
