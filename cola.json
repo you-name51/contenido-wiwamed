@@ -1315,31 +1315,76 @@
    "nota": "Secuencia Radiofrecuencia multipolar 6/6"
   },
   {
-   "tipo": "historia",
+   "tipo": "reel",
+   "fecha": "2026-12-28",
+   "hora": "19",
+   "archivo": "reels/algo_incomodo.mp4",
+   "nota": "algo_incomodo",
+   "caption": "Voy a decir algo incómodo 🤫 Decir que no lo necesitas, pero preocuparte cada vez que te tomas una foto… es contradictorio. Si esa línea de la frente ya te molesta, ignorarla no la va a desaparecer. No se trata de cambiar tu cara: se trata de suavizar esas arruguitas. Si ya te incomoda, es momento de revisarlo.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#lineasdeexpresion #arrugas #toxinabotulinica #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
+   "portada": "portadas/algo_incomodo.jpg"
+  },
+  {
+   "tipo": "reel",
    "fecha": "2026-12-29",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s13.mp4",
-   "nota": "s13 · Medicina con criterio, no una moda"
+   "hora": "07",
+   "archivo": "reels/rejuvenecimiento_facial.mp4",
+   "nota": "rejuvenecimiento_facial",
+   "caption": "¿Rejuvenecer tu piel duele? No duele. No incapacita ✨ Acompaña a nuestro paciente minuto a minuto: llegada 9:37, preparación, láser… y a las 9:53 ya está listo para seguir con su día. Una piel más luminosa, fresca y revitalizada, en manos médicas.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#rejuvenecimientofacial #laser #pielluminosa #sinincapacidad #medicinaestetica #cucuta #wiwamedicalcenter",
+   "portada": "portadas/rejuvenecimiento_facial.jpg"
   },
   {
    "tipo": "historia",
    "fecha": "2026-12-29",
-   "hora": "13",
+   "hora": "08",
    "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s11.mp4",
-   "nota": "s11 · ¿Dónde hacen sueroterapia en Cúcuta?"
+   "tema": "Rejuvenecimiento facial",
+   "archivo": "historias/sec_rejuvenecimiento/01.mp4",
+   "nota": "Secuencia Rejuvenecimiento facial 1/6"
   },
   {
    "tipo": "historia",
    "fecha": "2026-12-29",
-   "hora": "20",
+   "hora": "10",
    "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s14.mp4",
-   "nota": "s14 · Cómo agendar"
+   "tema": "Rejuvenecimiento facial",
+   "archivo": "historias/sec_rejuvenecimiento/02.mp4",
+   "nota": "Secuencia Rejuvenecimiento facial 2/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2026-12-29",
+   "hora": "12",
+   "fuente": "repo",
+   "tema": "Rejuvenecimiento facial",
+   "archivo": "historias/sec_rejuvenecimiento/03.mp4",
+   "nota": "Secuencia Rejuvenecimiento facial 3/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2026-12-29",
+   "hora": "14",
+   "fuente": "repo",
+   "tema": "Rejuvenecimiento facial",
+   "archivo": "historias/sec_rejuvenecimiento/04.mp4",
+   "nota": "Secuencia Rejuvenecimiento facial 4/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2026-12-29",
+   "hora": "16",
+   "fuente": "repo",
+   "tema": "Rejuvenecimiento facial",
+   "archivo": "historias/sec_rejuvenecimiento/05.mp4",
+   "nota": "Secuencia Rejuvenecimiento facial 5/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2026-12-29",
+   "hora": "18",
+   "fuente": "repo",
+   "tema": "Rejuvenecimiento facial",
+   "archivo": "historias/sec_rejuvenecimiento/06.mp4",
+   "nota": "Secuencia Rejuvenecimiento facial 6/6"
   },
   {
    "tipo": "historia",
@@ -1360,6 +1405,15 @@
    "nota": "o13 · ¿Quién hace el trasplante capilar?"
   },
   {
+   "tipo": "reel",
+   "fecha": "2026-12-30",
+   "hora": "19",
+   "archivo": "reels/comentarios_que_no_se_olvidan.mp4",
+   "nota": "comentarios_que_no_se_olvidan",
+   "caption": "“¿Tuviste acné, cierto?” 💬 Hay comentarios que no se olvidan. Tal vez lo dicen sin mala intención, pero tú lo sientes. Las marcas del acné tienen tratamiento médico: agenda tu cita de valoración y conoce tu opción.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#marcasdeacne #cicatricesdeacne #acne #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
+   "portada": "portadas/comentarios_que_no_se_olvidan.jpg"
+  },
+  {
    "tipo": "historia",
    "fecha": "2026-12-30",
    "hora": "20",
@@ -1367,6 +1421,15 @@
    "tema": "Trasplante capilar",
    "archivo": "historias/t2.mp4",
    "nota": "t2 · ¿Por dónde empieza un trasplante capilar?"
+  },
+  {
+   "tipo": "reel",
+   "fecha": "2026-12-31",
+   "hora": "07",
+   "archivo": "reels/no_te_ves_igual.mp4",
+   "nota": "no_te_ves_igual",
+   "caption": "No te ves igual que hace 2 años… y no es tu imaginación 👀 Las líneas dinámicas se están quedando en reposo, y eso no se corrige con cremas: se corrige relajando el músculo. Si llevas tiempo pensándolo, deja de postergarlo.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#lineasdeexpresion #toxinabotulinica #arrugas #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
+   "portada": "portadas/no_te_ves_igual.jpg"
   },
   {
    "tipo": "historia",
@@ -1414,6 +1477,15 @@
    "nota": "l11 · Piel limpia, piel hidratada"
   },
   {
+   "tipo": "reel",
+   "fecha": "2027-01-01",
+   "hora": "19",
+   "archivo": "reels/las_marcas_no.mp4",
+   "nota": "las_marcas_no",
+   "caption": "El acné fue una etapa… pero las marcas no. Han pasado 5, 10 años y siguen ahí 🩺 No es por falta de disciplina en tu rutina de skincare, ni por falta de cuidado: muchas cicatrices necesitan un tratamiento profundo, no superficial. Este año, empieza por una valoración.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#cicatricesdeacne #marcasdeacne #texturadelapiel #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
+   "portada": "portadas/las_marcas_no.jpg"
+  },
+  {
    "tipo": "historia",
    "fecha": "2027-01-01",
    "hora": "20",
@@ -1421,6 +1493,15 @@
    "tema": "Limpieza facial",
    "archivo": "historias/l13.mp4",
    "nota": "l13 · ¿Hace cuánto no le das un respiro a tu piel?"
+  },
+  {
+   "tipo": "reel",
+   "fecha": "2027-01-02",
+   "hora": "07",
+   "archivo": "reels/maquillaje_que_cubre.mp4",
+   "nota": "maquillaje_que_cubre",
+   "caption": "Maquillaje que cubre, piel que mejora 💄➡️✨ El maquillaje se va en las noches, pero la textura sigue ahí. El láser CO2 estimula una regeneración real: no disimula, sí mejora. Si quieres dejar de depender del maquillaje para camuflar las imperfecciones de tu piel, agenda tu valoración.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#laserco2 #cicatricesdeacne #texturadelapiel #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
+   "portada": "portadas/maquillaje_que_cubre.jpg"
   },
   {
    "tipo": "historia",
