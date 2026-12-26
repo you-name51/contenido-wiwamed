@@ -2,7 +2,7 @@
 (el reel de la 1:00 p. m. ya va por Business Suite). Uso: python armar_cola.py -> cola.json"""
 import json, datetime as dt
 
-PIE = ("\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n"
+PIE = ("\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, barrio Blanco, Cúcuta\n"
        "🌐 wiwamedicalcenter.com")
 
 REELS = [  # (fecha, id, texto, hashtags) — sin marcas (pedido del doctor)
