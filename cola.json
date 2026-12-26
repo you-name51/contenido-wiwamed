@@ -1055,129 +1055,12 @@
   },
   {
    "tipo": "historia",
-   "fecha": "2026-12-24",
-   "hora": "09",
+   "fecha": "2026-12-26",
+   "hora": "13",
    "fuente": "repo",
    "tema": "Sueroterapia",
    "archivo": "historias/s08.mp4",
    "nota": "s08 · Bienestar con criterio médico"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-24",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/s10.mp4",
-   "nota": "s10 · 3 cosas que debes saber"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-24",
-   "hora": "19",
-   "archivo": "reels/muchas_facetas.mp4",
-   "nota": "muchas_facetas",
-   "caption": "Una piel, muchas facetas ✨ Inyectar, definir, energía y luz: cada técnica tiene su momento, y tu plan las combina según lo que tu piel necesita.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#medicinaestetica #rejuvenecimientofacial #cuidadodelapiel #cucuta #wiwamedicalcenter",
-   "portada": "portadas/muchas_facetas.jpg"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-24",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Sueroterapia",
-   "archivo": "historias/f_nochebuena.mp4",
-   "nota": "f_nochebuena · Feliz Nochebuena"
-  },
-  {
-   "tipo": "reel",
-   "fecha": "2026-12-25",
-   "hora": "07",
-   "archivo": "reels/de_perfil.mp4",
-   "nota": "de_perfil",
-   "caption": "De perfil 👤 Cada perfil es único: armonización con precisión, sin prisa y respetando tus rasgos. Se trabaja de frente, de lado y con medida.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#perfilado #armonizacionfacial #acidohialuronico #hombresquesecuidan #medicinaestetica #cucuta #wiwamedicalcenter",
-   "portada": "portadas/de_perfil.jpg"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-25",
-   "hora": "09",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/f_navidad.mp4",
-   "nota": "f_navidad · Feliz Navidad"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-25",
-   "hora": "13",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d10.mp4",
-   "nota": "d10 · Depilación láser también para hombres"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-25",
-   "hora": "20",
-   "fuente": "repo",
-   "tema": "Depilación láser",
-   "archivo": "historias/d11.mp4",
-   "nota": "d11 · ¿Por qué hacerla con un médico?"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "08",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/01.mp4",
-   "nota": "Secuencia Hollywood Peel 1/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "10",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/02.mp4",
-   "nota": "Secuencia Hollywood Peel 2/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "12",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/03.mp4",
-   "nota": "Secuencia Hollywood Peel 3/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "14",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/04.mp4",
-   "nota": "Secuencia Hollywood Peel 4/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "16",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/05.mp4",
-   "nota": "Secuencia Hollywood Peel 5/6"
-  },
-  {
-   "tipo": "historia",
-   "fecha": "2026-12-26",
-   "hora": "18",
-   "fuente": "repo",
-   "tema": "Hollywood Peel",
-   "archivo": "historias/sec_hollywood/06.mp4",
-   "nota": "Secuencia Hollywood Peel 6/6"
   },
   {
    "tipo": "reel",
@@ -1185,8 +1068,17 @@
    "hora": "19",
    "archivo": "reels/hollywood_peel.mp4",
    "nota": "hollywood_peel",
-   "caption": "El tratamiento de las estrellas ⭐ Karla vino a WIWA Medical Center a vivir el Hollywood Peel: capa de carbón y láser, en manos médicas. Acompáñala.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#hollywoodpeel #carbonpeel #laser #pielluminosa #medicinaestetica #cucuta #wiwamedicalcenter",
+   "caption": "El tratamiento de las estrellas ⭐ Karla vino a WIWA Medical Center a vivir el Hollywood Peel: capa de carbón y láser, en manos médicas. Acompáñala.\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#hollywoodpeel #carbonpeel #laser #pielluminosa #medicinaestetica #cucuta #wiwamedicalcenter",
    "portada": "portadas/hollywood_peel.jpg"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2026-12-26",
+   "hora": "20",
+   "fuente": "repo",
+   "tema": "Sueroterapia",
+   "archivo": "historias/s10.mp4",
+   "nota": "s10 · 3 cosas que debes saber"
   },
   {
    "tipo": "reel",
@@ -1194,7 +1086,7 @@
    "hora": "07",
    "archivo": "reels/limpieza_facial_pro.mp4",
    "nota": "limpieza_facial_pro",
-   "caption": "¿Cuándo fue la última vez que tu piel respiró? 🌿 Limpieza facial en 6 pasos: vapor, extracción, mascarilla, tecnología, luz LED y masaje. Una pausa en cabina para que tu piel —y tú— vuelvan a respirar.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#limpiezafacial #cuidadodelapiel #skincare #luzled #pielsana #cucuta #wiwamedicalcenter",
+   "caption": "¿Cuándo fue la última vez que tu piel respiró? 🌿 Limpieza facial en 6 pasos: vapor, extracción, mascarilla, tecnología, luz LED y masaje. Una pausa en cabina para que tu piel —y tú— vuelvan a respirar.\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#limpiezafacial #cuidadodelapiel #skincare #luzled #pielsana #cucuta #wiwamedicalcenter",
    "portada": "portadas/limpieza_facial_pro.jpg"
   },
   {
@@ -1320,7 +1212,7 @@
    "hora": "19",
    "archivo": "reels/algo_incomodo.mp4",
    "nota": "algo_incomodo",
-   "caption": "Voy a decir algo incómodo 🤫 Decir que no lo necesitas, pero preocuparte cada vez que te tomas una foto… es contradictorio. Si esa línea de la frente ya te molesta, ignorarla no la va a desaparecer. No se trata de cambiar tu cara: se trata de suavizar esas arruguitas. Si ya te incomoda, es momento de revisarlo.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#lineasdeexpresion #arrugas #toxinabotulinica #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
+   "caption": "Voy a decir algo incómodo 🤫 Decir que no lo necesitas, pero preocuparte cada vez que te tomas una foto… es contradictorio. Si esa línea de la frente ya te molesta, ignorarla no la va a desaparecer. No se trata de cambiar tu cara: se trata de suavizar esas arruguitas. Si ya te incomoda, es momento de revisarlo.\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#lineasdeexpresion #arrugas #toxinabotulinica #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
    "portada": "portadas/algo_incomodo.jpg"
   },
   {
@@ -1329,7 +1221,7 @@
    "hora": "07",
    "archivo": "reels/rejuvenecimiento_facial.mp4",
    "nota": "rejuvenecimiento_facial",
-   "caption": "¿Rejuvenecer tu piel duele? No duele. No incapacita ✨ Acompaña a nuestro paciente minuto a minuto: llegada 9:37, preparación, láser… y a las 9:53 ya está listo para seguir con su día. Una piel más luminosa, fresca y revitalizada, en manos médicas.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#rejuvenecimientofacial #laser #pielluminosa #sinincapacidad #medicinaestetica #cucuta #wiwamedicalcenter",
+   "caption": "¿Rejuvenecer tu piel duele? No duele. No incapacita ✨ Acompaña a nuestro paciente minuto a minuto: llegada 9:37, preparación, láser… y a las 9:53 ya está listo para seguir con su día. Una piel más luminosa, fresca y revitalizada, en manos médicas.\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#rejuvenecimientofacial #laser #pielluminosa #sinincapacidad #medicinaestetica #cucuta #wiwamedicalcenter",
    "portada": "portadas/rejuvenecimiento_facial.jpg"
   },
   {
@@ -1410,7 +1302,7 @@
    "hora": "19",
    "archivo": "reels/comentarios_que_no_se_olvidan.mp4",
    "nota": "comentarios_que_no_se_olvidan",
-   "caption": "“¿Tuviste acné, cierto?” 💬 Hay comentarios que no se olvidan. Tal vez lo dicen sin mala intención, pero tú lo sientes. Las marcas del acné tienen tratamiento médico: agenda tu cita de valoración y conoce tu opción.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#marcasdeacne #cicatricesdeacne #acne #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
+   "caption": "“¿Tuviste acné, cierto?” 💬 Hay comentarios que no se olvidan. Tal vez lo dicen sin mala intención, pero tú lo sientes. Las marcas del acné tienen tratamiento médico: agenda tu cita de valoración y conoce tu opción.\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#marcasdeacne #cicatricesdeacne #acne #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
    "portada": "portadas/comentarios_que_no_se_olvidan.jpg"
   },
   {
@@ -1428,7 +1320,7 @@
    "hora": "07",
    "archivo": "reels/no_te_ves_igual.mp4",
    "nota": "no_te_ves_igual",
-   "caption": "No te ves igual que hace 2 años… y no es tu imaginación 👀 Las líneas dinámicas se están quedando en reposo, y eso no se corrige con cremas: se corrige relajando el músculo. Si llevas tiempo pensándolo, deja de postergarlo.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#lineasdeexpresion #toxinabotulinica #arrugas #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
+   "caption": "No te ves igual que hace 2 años… y no es tu imaginación 👀 Las líneas dinámicas se están quedando en reposo, y eso no se corrige con cremas: se corrige relajando el músculo. Si llevas tiempo pensándolo, deja de postergarlo.\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#lineasdeexpresion #toxinabotulinica #arrugas #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
    "portada": "portadas/no_te_ves_igual.jpg"
   },
   {
@@ -1482,7 +1374,7 @@
    "hora": "19",
    "archivo": "reels/las_marcas_no.mp4",
    "nota": "las_marcas_no",
-   "caption": "El acné fue una etapa… pero las marcas no. Han pasado 5, 10 años y siguen ahí 🩺 No es por falta de disciplina en tu rutina de skincare, ni por falta de cuidado: muchas cicatrices necesitan un tratamiento profundo, no superficial. Este año, empieza por una valoración.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#cicatricesdeacne #marcasdeacne #texturadelapiel #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
+   "caption": "El acné fue una etapa… pero las marcas no. Han pasado 5, 10 años y siguen ahí 🩺 No es por falta de disciplina en tu rutina de skincare, ni por falta de cuidado: muchas cicatrices necesitan un tratamiento profundo, no superficial. Este año, empieza por una valoración.\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#cicatricesdeacne #marcasdeacne #texturadelapiel #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
    "portada": "portadas/las_marcas_no.jpg"
   },
   {
@@ -1500,7 +1392,7 @@
    "hora": "07",
    "archivo": "reels/maquillaje_que_cubre.mp4",
    "nota": "maquillaje_que_cubre",
-   "caption": "Maquillaje que cubre, piel que mejora 💄➡️✨ El maquillaje se va en las noches, pero la textura sigue ahí. El láser CO2 estimula una regeneración real: no disimula, sí mejora. Si quieres dejar de depender del maquillaje para camuflar las imperfecciones de tu piel, agenda tu valoración.\n\n📲 Agenda tu valoración por WhatsApp: 304 447 4012\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#laserco2 #cicatricesdeacne #texturadelapiel #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
+   "caption": "Maquillaje que cubre, piel que mejora 💄➡️✨ El maquillaje se va en las noches, pero la textura sigue ahí. El láser CO2 estimula una regeneración real: no disimula, sí mejora. Si quieres dejar de depender del maquillaje para camuflar las imperfecciones de tu piel, agenda tu valoración.\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#laserco2 #cicatricesdeacne #texturadelapiel #consejosdeldoctor #medicinaestetica #cucuta #wiwamedicalcenter",
    "portada": "portadas/maquillaje_que_cubre.jpg"
   },
   {
@@ -1585,6 +1477,24 @@
    "nota": "Secuencia Termolifting 6/6"
   },
   {
+   "tipo": "reel",
+   "fecha": "2027-01-03",
+   "hora": "19",
+   "archivo": "reels/muchas_facetas.mp4",
+   "nota": "muchas_facetas",
+   "caption": "Una piel, muchas facetas ✨ Inyectar, definir, energía y luz: cada técnica tiene su momento, y tu plan las combina según lo que tu piel necesita.\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#medicinaestetica #rejuvenecimientofacial #cuidadodelapiel #cucuta #wiwamedicalcenter",
+   "portada": "portadas/muchas_facetas.jpg"
+  },
+  {
+   "tipo": "reel",
+   "fecha": "2027-01-04",
+   "hora": "07",
+   "archivo": "reels/de_perfil.mp4",
+   "nota": "de_perfil",
+   "caption": "De perfil 👤 Cada perfil es único: armonización con precisión, sin prisa y respetando tus rasgos. Se trabaja de frente, de lado y con medida.\n\n📲 Agenda tu valoración por WhatsApp: 302 157 9690\n📍 Av. 1E #20-22, Los Caobos, Cúcuta\n🌐 wiwamedicalcenter.com\n\n#perfilado #armonizacionfacial #acidohialuronico #hombresquesecuidan #medicinaestetica #cucuta #wiwamedicalcenter",
+   "portada": "portadas/de_perfil.jpg"
+  },
+  {
    "tipo": "historia",
    "fecha": "2027-01-04",
    "hora": "09",
@@ -1664,6 +1574,87 @@
    "tema": "Toxina botulínica",
    "archivo": "historias/sec_toxina_ella/06.mp4",
    "nota": "Secuencia Toxina en ella 6/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-06",
+   "hora": "08",
+   "fuente": "repo",
+   "tema": "Hollywood Peel",
+   "archivo": "historias/sec_hollywood/01.mp4",
+   "nota": "Secuencia Hollywood Peel 1/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-06",
+   "hora": "10",
+   "fuente": "repo",
+   "tema": "Hollywood Peel",
+   "archivo": "historias/sec_hollywood/02.mp4",
+   "nota": "Secuencia Hollywood Peel 2/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-06",
+   "hora": "12",
+   "fuente": "repo",
+   "tema": "Hollywood Peel",
+   "archivo": "historias/sec_hollywood/03.mp4",
+   "nota": "Secuencia Hollywood Peel 3/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-06",
+   "hora": "14",
+   "fuente": "repo",
+   "tema": "Hollywood Peel",
+   "archivo": "historias/sec_hollywood/04.mp4",
+   "nota": "Secuencia Hollywood Peel 4/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-06",
+   "hora": "16",
+   "fuente": "repo",
+   "tema": "Hollywood Peel",
+   "archivo": "historias/sec_hollywood/05.mp4",
+   "nota": "Secuencia Hollywood Peel 5/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-06",
+   "hora": "18",
+   "fuente": "repo",
+   "tema": "Hollywood Peel",
+   "archivo": "historias/sec_hollywood/06.mp4",
+   "nota": "Secuencia Hollywood Peel 6/6"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-07",
+   "hora": "09",
+   "fuente": "repo",
+   "tema": "Depilación láser",
+   "archivo": "historias/d10.mp4",
+   "nota": "d10 · Depilación láser también para hombres"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-07",
+   "hora": "13",
+   "fuente": "repo",
+   "tema": "Depilación láser",
+   "archivo": "historias/d12.mp4",
+   "nota": "d12 · Este año, depilación láser médica"
+  },
+  {
+   "tipo": "historia",
+   "fecha": "2027-01-07",
+   "hora": "20",
+   "fuente": "repo",
+   "tema": "Depilación láser",
+   "archivo": "historias/d11.mp4",
+   "nota": "d11 · ¿Por qué hacerla con un médico?"
   }
  ]
 }
